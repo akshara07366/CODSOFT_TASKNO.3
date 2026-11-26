@@ -1,36 +1,115 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CareerHub – Job Portal
 
-## Getting Started
+A full-stack job portal built with Next.js that connects job seekers and recruiters through a simple and user-friendly platform.
 
-First, run the development server:
+## 🚀 Project Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+CareerHub is a web-based job portal designed to simplify the recruitment process. Candidates can explore job opportunities, manage their profiles, upload resumes, and apply for jobs. Recruiters can post job openings and manage candidate applications.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Candidate
+- User registration and login
+- Browse available job opportunities
+- View job details
+- Upload and manage resumes
+- Apply for jobs
+- Track job applications
+- Manage candidate profiles
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Recruiter
+- Recruiter authentication
+- Post new job openings
+- View and manage posted jobs
+- Edit and delete job listings
+- View candidate applications
+- Update application statuses
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Frontend:** Next.js, React, TypeScript
+- **Backend:** Next.js API Routes
+- **Database:** Prisma ORM
+- **File Storage:** Cloudinary
+- **Version Control:** Git and GitHub
+- **Deployment:** Vercel (planned)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📸 Screenshots
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Screenshots of the application will be added here.
 
-## Deploy on Vercel
+- Home Page
+- Login Page
+- Registration Page
+- Candidate Dashboard
+- Recruiter Dashboard
+- Job Listings
+- Resume Upload
+- Application Management
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## ⚙️ Installation and Setup
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/akshara07366/CODSOFT_TASKNO.3.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd CODSOFT_TASKNO.3
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Configure your environment variables in `.env` according to your database and Cloudinary configuration.
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+6. Open your browser at:
+
+   ```text
+   http://localhost:3000
+   ```
+
+## 🔐 Environment Variables
+
+Configure the required database and Cloudinary credentials locally. Never commit actual credentials or secret keys to GitHub.
+
+## 🔮 Future Improvements
+
+- Advanced job search and filtering
+- Email notifications
+- AI-based resume matching
+- Improved recruiter analytics
+- Enhanced application tracking
+
+## 👩‍💻 Author
+
+**Akshara Kumari**
+
+GitHub: [akshara07366](https://github.com/akshara07366)
+
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/homepage.png)
+
+### Candidate Dashboard
+![Candidate Dashboard](screenshots/candidate-dashboard.png)
+
+### Recruiter Dashboard
+![Recruiter Dashboard](screenshots/recruiter-dashboard.png)
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star.
