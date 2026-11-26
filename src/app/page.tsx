@@ -1,69 +1,111 @@
-import Image from "next/image";
+
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+    <main className="min-h-screen bg-slate-50">
+      {/* Navbar */}
+      <nav className="flex items-center justify-between bg-white px-10 py-5 shadow-sm">
+        <h1 className="text-2xl font-bold text-blue-600">
+          CareerHub
+        </h1>
+
+        <div className="flex items-center gap-8">
+          <Link href="/" className="text-gray-700 hover:text-blue-600">
+            Home
+          </Link>
+          <Link href="/jobs" className="text-gray-700 hover:text-blue-600">
+            Find Jobs
+          </Link>
+          <Link href="/login" className="text-gray-700 hover:text-blue-600">
+            Login
+          </Link>
+          <Link
+            href="/register"
+            className="rounded-lg bg-blue-600 px-5 py-2 text-white hover:bg-blue-700"
           >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            Sign Up
+          </Link>
         </div>
-      </main>
-    </div>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="px-6 py-24 text-center">
+        <p className="mb-4 font-semibold text-blue-600">
+          YOUR CAREER, YOUR FUTURE
+        </p>
+
+        <h2 className="mx-auto max-w-3xl text-5xl font-bold text-slate-900">
+          Find Your Dream Job and Build Your Future
+        </h2>
+
+        <p className="mx-auto mt-6 max-w-xl text-lg text-gray-600">
+          Discover exciting opportunities, connect with top employers,
+          and take the next step in your career.
+        </p>
+
+        {/* Search Bar */}
+        <div className="mx-auto mt-10 flex max-w-2xl flex-col gap-3 rounded-xl bg-white p-3 shadow-lg sm:flex-row">
+          <input
+            type="text"
+            placeholder="Job title or keyword"
+            className="flex-1 rounded-lg border p-3 outline-none"
+          />
+
+          <button className="rounded-lg bg-blue-600 px-8 py-3 font-semibold text-white hover:bg-blue-700">
+            Search Jobs
+          </button>
+        </div>
+
+        <p className="mt-5 text-sm text-gray-500">
+          Popular: Developer · Designer · Data Analyst · Marketing
+        </p>
+      </section>
+
+      {/* Features */}
+      <section className="mx-auto grid max-w-6xl gap-6 px-6 pb-20 md:grid-cols-3">
+        {[
+          {
+            icon: "💼",
+            title: "Explore Jobs",
+            description: "Discover opportunities that match your skills."
+          },
+          {
+            icon: "📄",
+            title: "Upload Resume",
+            description: "Showcase your experience to potential employers."
+          },
+          {
+            icon: "🚀",
+            title: "Grow Your Career",
+            description: "Connect with recruiters and achieve your goals."
+          }
+        ].map((item) => (
+          <div
+            key={item.title}
+            className="rounded-2xl bg-white p-8 text-center shadow-sm"
+          >
+            <div className="text-4xl">{item.icon}</div>
+            <h3 className="mt-4 text-xl font-bold text-slate-800">
+              {item.title}
+            </h3>
+            <p className="mt-3 text-gray-600">
+              {item.description}
+            </p>
+          </div>
+        ))}
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-slate-900 px-6 py-8 text-center text-white">
+        <h3 className="text-xl font-bold">CareerHub</h3>
+        <p className="mt-2 text-sm text-gray-400">
+          Connecting Talent with Opportunity.
+        </p>
+        <p className="mt-4 text-sm text-gray-500">
+          © 2026 CareerHub. All rights reserved.
+        </p>
+      </footer>
+    </main>
   );
 }
